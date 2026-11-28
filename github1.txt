@@ -1,0 +1,10 @@
+git --version
+git config --global user.name "user name of the acc holder"
+git config --global user.email "user mail id"
+git init
+git add .
+git status
+git commit -m "test run"
+git branch -M main
+git remote add origin (repo url)
+git push -u origin main
